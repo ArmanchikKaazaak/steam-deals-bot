@@ -42,7 +42,7 @@ Telegram-бот, который отслеживает крупные скидк
 1. Склонируйте репозиторий:
 
    ```bash
-   git clone https://github.com/USERNAME/steam-deals-bot.git
+   git clone https://github.com/ArmanchikKaazaak/steam-deals-bot.git
    cd steam-deals-bot
    ```
 
